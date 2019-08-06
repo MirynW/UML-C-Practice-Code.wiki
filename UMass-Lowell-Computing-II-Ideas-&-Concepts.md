@@ -7,7 +7,7 @@ Welcome to the UML-C-Practice-Code wiki!
 ***
 
 ## Project One that I have included on this repo is a Bank Account system.
-For the most part it is a remake of a program I did for my previous course in Java minus read/write and some other functionality. The main algorithms that are used in this project rely on using a vector data type (dynamic array of 0-n elements). The key ideas I focussed on were sorting and searching. The program allows the creation of multiple accounts that are handled via pointers. One account creation, we pass the vector's address to the function,
+For the most part it is a remake of a program I did for my previous course in Java minus read/write and some other functionality. The main algorithms that are used in this project rely on using a vector data type (dynamic array of 0-n elements). The key ideas I focussed on were sorting and searching. The program allows the creation of multiple accounts that are handled via pointers. On account creation, we pass the vector's address to the function,
 
 ```c
 access = create(&account_array);      
